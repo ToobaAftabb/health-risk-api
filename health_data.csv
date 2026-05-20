@@ -1,0 +1,7 @@
+age,bmi,blood_pressure,glucose,smoking,risk
+25,22,120,90,No,Low
+45,31,145,150,Yes,High
+35,27,130,110,No,Medium
+50,34,160,180,Yes,High
+28,24,118,95,No,Low
+40,29,140,135,Yes,Medium
